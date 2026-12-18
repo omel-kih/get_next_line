@@ -383,10 +383,6 @@ The key lesson is that **reading bytes and returning lines are different jobs**.
 - [`malloc(3)` — Linux manual](https://man7.org/linux/man-pages/man3/malloc.3.html)
 - [POSIX `read()` specification](https://pubs.opengroup.org/onlinepubs/9799919799/functions/read.html)
 
-## 🤖 AI Usage
-
-AI was used as a learning aid to clarify concepts related to file descriptors, static variables, dynamic memory allocation, buffer management, and the behavior of `read()`. The focus was on understanding the reasoning behind the implementation and the responsibility of each helper function.
-
 ---
 
 <div align="center">
